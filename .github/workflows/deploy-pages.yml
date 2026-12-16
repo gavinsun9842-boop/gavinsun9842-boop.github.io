@@ -35,8 +35,8 @@ jobs:
 
       - name: Build site
         env:
-          # 媒体资源走 gooseislet.cn 的 /assets/ 路径（复用主站 HTTPS 证书）：回滚时删除该 env 即切回仓库内的相对路径
-          VITE_MEDIA_BASE_URL: https://gooseislet.cn/assets
+          # 媒体资源走 gooseislet.cn 的 /gerenji/ 路径（复用主站 HTTPS 证书）：回滚时删除该 env 即切回仓库内的相对路径
+          VITE_MEDIA_BASE_URL: https://gooseislet.cn/gerenji
         run: npm run build
 
       - name: Upload Pages artifact

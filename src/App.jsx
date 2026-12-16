@@ -85,7 +85,7 @@ const projects = [
     wide: true,
     tags: ['React', 'TypeScript', 'Node.js', 'Prisma', 'MySQL'],
     meta: ['测试 / 正式双环境', 'ICP + 公安备案'],
-    href: 'https://nnezxyq.cn',
+    href: 'https://gooseislet.cn',
   },
   {
     id: '02',

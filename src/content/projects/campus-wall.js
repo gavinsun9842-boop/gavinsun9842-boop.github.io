@@ -13,7 +13,7 @@ export default {
   scene: ' 在校学生、外界人士',
   status: '已备案部署，已向校方请示，在校方指导下进行部分整改',
   links: [
-    { label: '部署站点', href: 'https://nnezxyq.cn' },
+    { label: '部署站点', href: 'https://gooseislet.cn' },
   ],
   stack: ['React', 'TypeScript', 'Node.js', 'MySQL'],
   thumb: null,
